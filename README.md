@@ -27,7 +27,7 @@ Homeowners finishing builds, developers and estate projects, facility managers a
 
 Send project location, photos or video, measurements, work needed, colour choice if known, and timeline.
 
-- WhatsApp: +234 902 158 2972
+- Phone: +234 703 022 0713 · WhatsApp only: +234 902 158 2972
 - Email: bqconsults@gmail.com
 - Hours: every day, 8am to 8pm
 
